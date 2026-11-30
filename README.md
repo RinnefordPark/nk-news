@@ -19,7 +19,7 @@ No ads, no tracking, no corpo algorithm deciding what you see. Just the data, de
 Point your RSS reader at:
 
 ```
-https://YOURNAME.github.io/nk-feed/feed.xml
+https://rinnefordpark.github.io/nk-feed/feed.xml
 ```
 
 Works in any standard reader: Feedly, Inoreader, NetNewsWire, Thunderbird, Miniflux, FreshRSS, newsboat, you name it. If your reader speaks RSS 2.0, we're compatible.
@@ -51,10 +51,6 @@ The feed keeps the **30 most recent items**. Older entries roll off.
     └─> commits feed.xml to main
     └─> GitHub Pages serves it to your reader
 ```
-
-Fully automated, built and maintained with Claude.
-
----
 
 ## ⚠️ Fine Print
 
