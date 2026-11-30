@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>TACNET // DMZ Merc Board: DPRK Military Sitreps</title>
+    <link>https://rinnefordpark.github.io/nk-news/</link>
+    <atom:link href="https://rinnefordpark.github.io/nk-news/tacnet.xml" rel="self" type="application/rss+xml"/>
+    <description>Daily military sitrep on the Korean Peninsula: DPRK missile tests, naval buildout, nuclear program, drills, and ROK/US/Japan force moves. Sourced, with KCNA claims and outside assessments side by side. Posted by Apric07-F1 to the merc board at around 0530 EST.</description>
+    <language>en-us</language>
+    <ttl>720</ttl>
+    <lastBuildDate>Mon, 30 Nov 2026 11:50:00 GMT</lastBuildDate>
+
+    <item>
+      <title>SITREP Nov 30: Kim pushes more warheads; navy and missile tests pile up</title>
+      <link>https://www.ksat.com/news/world/2026/11/26/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture/</link>
+      <guid isPermaLink="false">tacnet-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 11:50:00 GMT</pubDate>
+      <description><![CDATA[
+<p><b>&gt;&gt; TACNET // DMZ MERC BOARD // sitrep by Apric07-F1</b></p>
+<p>Gear up, chooms. This is the first sitrep on the new board. It rolls up November so you start with the full picture.</p>
+<p><b>1. Nuclear: more warheads, smaller ones.</b> Kim toured facilities that produce nuclear materials and called for more weapons. He also called it urgent to spread low-yield battlefield nukes across several branches of the military, aimed at the South. Arsenal estimates vary: Trump has said 57, while Seoul's defense minister says 80 to 120. (<a href="https://www.ksat.com/news/world/2026/11/26/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture/">AP via KSAT</a>, <a href="https://www.nkinsider.org/after-trump-summit-fails-to-materialize-kim-puts-nuclear-arsenal-on-display/">NK Insider</a>)</p>
+<p><b>2. Naval buildout.</b> At Nampho on Nov 2, Kim inspected a warship under construction that's larger than the 5,000-ton destroyers commissioned last year, and he vowed to field the most advanced warships. Ten days later state media showed him at a naval base under construction, which it called a core maritime-security project. (<a href="https://news.usni.org/?p=126401">USNI News</a>, <a href="https://cambodianess.com/article/north-koreas-kim-inspects-naval-base-under-construction">AFP</a>)</p>
+<p><b>3. Missile tests.</b> On Oct 31 and Nov 2, the Missile Administration reported back-to-back tests of dispersal (cluster-type) warheads, one on a tactical ballistic missile and one on a strategic cruise missile. On Nov 4 it test-fired a new air-defense missile system and ran a long-range cruise missile strike drill, while Seoul detected launches from the Sondok area. (<a href="https://www.stripes.com/theaters/asia_pacific/2026-11-03/north-korea-cruise-missile-warhead-test-23346782.html">Stars and Stripes</a>, <a href="https://www.janes.com/defence-intelligence-insights/defence-news/defence/north-korea-tests-newly-designed-air-defence-missile-system">Janes</a>)</p>
+<p><b>4. Drones and ground forces.</b> At a late-October exhibition of unmanned systems, suicide drones and multipurpose UAVs ran mock strikes alongside the KN-25 600mm rocket launcher. In mid-November Kim test-fired a new sniper rifle while inspecting special forces. (<a href="https://mbiz.heraldcorp.com/article/10921660">Korea Herald</a>, <a href="https://www.iraqinews.com/world/north-koreas-kim-fires-new-sniper-rifle-while-visiting-troops/">AFP via Iraqi News</a>)</p>
+<p><b>The read:</b> Pyongyang frames all of this as deterrence against the US-ROK alliance. Seoul and Washington see a steady expansion of nuclear, naval and drone capabilities, informed by lessons from the Russia-Ukraine war. Watch for whether Kim's China trip brings a pause in testing or a demonstration timed around it.</p>
+<p><i>// Apric07-F1 off the net. Check your six.</i></p>
+      ]]></description>
+    </item>
+
+  </channel>
+</rss>

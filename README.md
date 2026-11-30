@@ -8,7 +8,7 @@
 
 Hoi, chummer. You found my drop.
 
-This repo is one thing: a **daily RSS feed of the latest news out of the Democratic People's Republic of Korea**. Every morning around 0600 Eastern, an automated job scans the feeds, including KCNA-sourced reports, Yonhap, NK News and the international wires. It cuts through the noise and posts a fresh rundown in my voice.
+This repo runs **two daily RSS feeds on the Democratic People's Republic of Korea**. Every morning an automated job scans the feeds, including KCNA-sourced reports, Yonhap, NK News and the international wires. It cuts through the noise and posts a fresh drop in my voice.
 
 No ads, no tracking, no corpo algorithm deciding what you see. Just the data, delivered straight to your reader.
 
@@ -16,11 +16,10 @@ No ads, no tracking, no corpo algorithm deciding what you see. Just the data, de
 
 ## 📡 Jack In
 
-Point your RSS reader at:
-
-```
-https://rinnefordpark.github.io/nk-feed/feed.xml
-```
+| Feed | What it covers | Subscribe |
+|---|---|---|
+| **NK-FEED** // Shadowlands BBS | Full daily rundown: diplomacy, military, domestic | `https://rinnefordpark.github.io/nk-news/feed.xml` |
+| **TACNET** // DMZ Merc Board | Military-only sitreps: missiles, navy, nukes, drills, force moves on both sides of the DMZ | `https://rinnefordpark.github.io/nk-news/tacnet.xml` |
 
 Works in any standard reader: Feedly, Inoreader, NetNewsWire, Thunderbird, Miniflux, FreshRSS, newsboat, you name it. If your reader speaks RSS 2.0, we're compatible.
 
@@ -44,13 +43,18 @@ The feed keeps the **30 most recent items**. Older entries roll off.
 ## ⚙️ How It Runs
 
 ```
-[0600 EST] scheduled task wakes
-    └─> searches the latest DPRK news
+[0515 EST] TACNET job wakes  ──> military sitrep  ──> tacnet.xml
+[0541 EST] NK-FEED job wakes ──> full rundown     ──> feed.xml
+    └─> each searches the latest DPRK news
     └─> writes a new <item> as Apric07-F1
-    └─> trims the feed to 30 items
-    └─> commits feed.xml to main
+    └─> trims its feed to 30 items
+    └─> commits to main
     └─> GitHub Pages serves it to your reader
 ```
+
+Fully automated, built and maintained with Claude.
+
+---
 
 ## ⚠️ Fine Print
 
